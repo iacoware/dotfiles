@@ -26,3 +26,9 @@ export LESS_TERMCAP_md="${yellow}";
 
 # Don’t clear the screen after quitting a manual page.
 export MANPAGER='less -X';
+
+# This make omz (zsh) respect the $TMPDIR vairabile when using compinit, 
+# which is used for caching the completion system. It's relevant only 
+# when using Claude Code in sandbox mode.Without it you should see an 
+# error in CC "operation not permitted: /tmp/claude-501"
+export ZSH_COMPDUMP="${TMPDIR:-$HOME/.cache}/zcompdump-${ZSH_VERSION}"

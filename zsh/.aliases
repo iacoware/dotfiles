@@ -121,3 +121,10 @@ alias pnr="pnpm run"
 alias pne="pnpm exec"
 alias pnx="pnpm dlx"
 alias pnw="pnpm --recursive"
+
+# socket.dev firewall (ammazzano la sandox di claude)
+# alias npm="sfw npm"
+# alias npx="sfw npx"
+# alias pnpm="sfw pnpm"
+# alias yarn="sfw yarn"
+
