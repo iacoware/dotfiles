@@ -52,3 +52,12 @@ function dkrmi() {
 function openports() {
 	sudo lsof -iTCP -sTCP:LISTEN -n -P | awk 'NR>1 {print $9, $1, $2}' | sed 's/.*://' | sort -n | while read port process pid; do echo "Port $port: $(ps -p $pid -o command= | sed 's/^-//') (PID: $pid)"; done
 }
+
+# Alias for pnpm --filter <package> run <script>
+function pnf() {
+    if [ -z "$1" ] || [ -z "$2" ]; then
+      echo "Usage: pnf <package> <script>"
+      return 1
+    fi
+    pnpm --filter="$1" run "$2"
+  }
