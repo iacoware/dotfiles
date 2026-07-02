@@ -115,6 +115,7 @@ export ADBLOCK=1
 
 eval "$(starship init zsh)"
 eval "$(fnm env)"
+eval "$(mise activate zsh)"
 eval "$(direnv hook zsh)"
 eval "$(atuin init zsh --disable-up-arrow)"
 
