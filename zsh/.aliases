@@ -89,6 +89,7 @@ alias zip="7z a -r"
 # Count lines of code
 alias sloc="sloc -e 'node_modules|\.git\b|\bbin\b|\bobj\b|\bdist\b|\.cache\b'"
 alias cloc='cloc --exclude-dir=node_modules,.git,.cache,dist,bin,obj,.vscode,.idea,.terraform,.next,.turbo,.sst,published,wwwroot,__mocks__,legacy-db,layouts-laura,examples,pimcore,dumps,.repos,repos --exclude-ext=tfstate --not-match-f="package-lock|deps\.json|pnpm-lock"'
+alias cloc2="tokei"
 
 # AWS profile switching
 alias awsp="source _awsp"
