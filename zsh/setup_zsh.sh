@@ -5,7 +5,7 @@ BASEDIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 files=(
 	.zshrc .zsh_prompt .zprofile
 	.aliases .functions .exports
-	.hushlogin .path .extra
+	.hushlogin .path
 )
 
 for file in "${files[@]}"; do
